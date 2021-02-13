@@ -8,6 +8,8 @@
 | Posts |
 | ----- |
 | [Real-time data streaming using FastAPI and WebSockets](https://stribny.name/blog/2020/07/real-time-data-streaming-using-fastapi-and-websockets/) |
+| [Microservice in Python using FastAPI](https://dev.to/paurakhsharma/microservice-in-python-using-fastapi-24cc) |
+| [Python Microservices With gRPC](https://realpython.com/python-microservices-grpc/) |
 
 | Projects |
 | -------- |
@@ -17,7 +19,9 @@
 | [OvalMoney / celery-exporter](https://github.com/OvalMoney/celery-exporter) |
 | [mehdigmira / celery-dashboard](https://github.com/mehdigmira/celery-dashboard) |
 | [mingrammer / diagrams](https://github.com/mingrammer/diagrams) |
+| [paurakhsharma/python-microservice-fastapi ](https://github.com/paurakhsharma/python-microservice-fastapi) |
 
 | Resources |
 | --------- |
 | [Celery Monitoring](https://grafana.com/grafana/dashboards/10026) |
+
