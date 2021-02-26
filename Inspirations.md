@@ -10,6 +10,7 @@
 | [Real-time data streaming using FastAPI and WebSockets](https://stribny.name/blog/2020/07/real-time-data-streaming-using-fastapi-and-websockets/) |
 | [Microservice in Python using FastAPI](https://dev.to/paurakhsharma/microservice-in-python-using-fastapi-24cc) |
 | [Python Microservices With gRPC](https://realpython.com/python-microservices-grpc/) |
+| [How to Boost your Python Apps using Httpx and Asynchronous Call](https://medium.com/swlh/how-to-boost-your-python-apps-using-httpx-and-asynchronous-calls-9cfe6f63d6ad) |
 
 | Projects |
 | -------- |
