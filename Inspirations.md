@@ -12,6 +12,8 @@
 | [Python Microservices With gRPC](https://realpython.com/python-microservices-grpc/) |
 | [How to Boost your Python Apps using Httpx and Asynchronous Call](https://medium.com/swlh/how-to-boost-your-python-apps-using-httpx-and-asynchronous-calls-9cfe6f63d6ad) |
 | [Introduction to ASGI: Emergence of an Async Python Web Ecosystem](https://florimond.dev/blog/articles/2019/08/introduction-to-asgi-async-python-web/) |
+| [Async IO in Python: A Complete Walkthrough](https://realpython.com/async-io-python/) |
+| [Simple chat application using Websockets with FastAPI](https://dev.to/gealber/simple-chat-application-using-websockets-with-fastapi-3gn7) |
 
 | Projects |
 | -------- |
