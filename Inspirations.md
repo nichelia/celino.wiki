@@ -11,6 +11,7 @@
 | [Microservice in Python using FastAPI](https://dev.to/paurakhsharma/microservice-in-python-using-fastapi-24cc) |
 | [Python Microservices With gRPC](https://realpython.com/python-microservices-grpc/) |
 | [How to Boost your Python Apps using Httpx and Asynchronous Call](https://medium.com/swlh/how-to-boost-your-python-apps-using-httpx-and-asynchronous-calls-9cfe6f63d6ad) |
+| [Introduction to ASGI: Emergence of an Async Python Web Ecosystem](https://florimond.dev/blog/articles/2019/08/introduction-to-asgi-async-python-web/) |
 
 | Projects |
 | -------- |
