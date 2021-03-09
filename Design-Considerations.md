@@ -1,5 +1,5 @@
 Eligible (micro)service:
-* small footprint (both codebase, dependencies wise).
+* small footprint (both codebase, dependency wise).
   * Limited number of files, functions, lines of code.
 * Backend exposed only via API.
 * Third-party connections to be isolated (e.g. dedicated database for each service).
